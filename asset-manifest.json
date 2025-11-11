@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/advice-generator/static/css/main.4f78b518.css",
+    "main.js": "/advice-generator/static/js/main.73893fdc.js",
+    "static/js/453.a61b478b.chunk.js": "/advice-generator/static/js/453.a61b478b.chunk.js",
+    "index.html": "/advice-generator/index.html",
+    "static/media/icon-dice.svg": "/advice-generator/static/media/icon-dice.08691e4c24c11b5ba564e06b1f6bcbf3.svg",
+    "static/media/pattern-divider-mobile.svg": "/advice-generator/static/media/pattern-divider-mobile.aca38726412164df099c43d4f2fed72e.svg",
+    "main.4f78b518.css.map": "/advice-generator/static/css/main.4f78b518.css.map",
+    "main.73893fdc.js.map": "/advice-generator/static/js/main.73893fdc.js.map",
+    "453.a61b478b.chunk.js.map": "/advice-generator/static/js/453.a61b478b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4f78b518.css",
+    "static/js/main.73893fdc.js"
+  ]
+}
